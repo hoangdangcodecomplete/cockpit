@@ -153,6 +153,11 @@ const SmartReportHub = lazy(() =>
 const RegisterPage = lazy(() =>
   import('./pages/3.startpass-register.jsx')
 );
+const PasswordResetPage = lazy(() =>
+  import('./pages/4.startpass-password-reset.jsx')
+);
+
+const SetupPage = lazy(() => import('./pages/7.startpass-setup.jsx'));
 
 // ★新規追加: KPI分析モジュール
 const KpiAnalysis = lazy(() =>
@@ -264,7 +269,8 @@ export default function App() {
           <Route path="/login" element={<Login />} />
           <Route path="/legal" element={<Legal />} />
           <Route path="/register" element={<RegisterPage />} />
-
+          <Route path="/password/reset" element={<PasswordResetPage />} />
+          <Route path="/setup" element={<SetupPage />} />
 
           {/* ===========================================================
               B. STRATEGIC COCKPIT NODES (User requested 16 core items)
