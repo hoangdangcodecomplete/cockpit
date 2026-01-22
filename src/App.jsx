@@ -270,11 +270,13 @@ export default function App() {
           <Route path="/legal" element={<Legal />} />
           <Route path="/register" element={<RegisterPage />} />
           <Route path="/password/reset" element={<PasswordResetPage />} />
-          <Route path="/setup" element={<SetupPage />} />
+          {/* <Route path="/setup" element={<SetupPage />} /> */}
 
           {/* ===========================================================
               B. STRATEGIC COCKPIT NODES (User requested 16 core items)
               =========================================================== */}
+          <Route path="/setup" element={<SetupPage />} />
+
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/smart-report" element={<SmartReportHub />} />
 
